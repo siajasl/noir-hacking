@@ -1,0 +1,6 @@
+[package]
+name = "noir_hacking"
+type = "bin"
+authors = ["siajasl"]
+
+[dependencies]
